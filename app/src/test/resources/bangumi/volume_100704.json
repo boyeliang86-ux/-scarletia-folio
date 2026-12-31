@@ -1,0 +1,15 @@
+{
+  "id": 100704,
+  "type": 1,
+  "name": "無職転生 (1)",
+  "name_cn": "无职转生 (1)",
+  "date": "2014-01-23",
+  "platform": "小说",
+  "images": {"large": "https://lain.bgm.tv/pic/cover/l/100704.jpg", "common": "https://lain.bgm.tv/pic/cover/c/100704.jpg"},
+  "infobox": [
+    {"key": "ISBN", "value": "978-4-04-066220-6"},
+    {"key": "出版社", "value": "KADOKAWA"},
+    {"key": "发售日", "value": "2014-01-23"},
+    {"key": "版本:东立版", "value": "东立出版社"}
+  ]
+}
