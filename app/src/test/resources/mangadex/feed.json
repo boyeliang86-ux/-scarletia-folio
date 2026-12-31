@@ -1,0 +1,65 @@
+{
+  "result": "ok",
+  "data": [
+    {
+      "id": "ch-0001",
+      "type": "chapter",
+      "attributes": {
+        "volume": "1",
+        "chapter": "1",
+        "title": "冒险的结束",
+        "translatedLanguage": "zh",
+        "pages": 20,
+        "publishAt": "2021-01-01T00:00:00+00:00",
+        "externalUrl": null,
+        "isUnavailable": false
+      },
+      "relationships": [{"id": "g1", "type": "scanlation_group", "attributes": {"name": "示例组"}}]
+    },
+    {
+      "id": "ch-0002",
+      "type": "chapter",
+      "attributes": {
+        "volume": "1",
+        "chapter": "2.5",
+        "title": null,
+        "translatedLanguage": "zh",
+        "pages": 18,
+        "externalUrl": null,
+        "isUnavailable": false
+      },
+      "relationships": []
+    },
+    {
+      "id": "ch-ext",
+      "type": "chapter",
+      "attributes": {
+        "volume": null,
+        "chapter": "100",
+        "title": "外链话",
+        "translatedLanguage": "en",
+        "pages": 0,
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1",
+        "isUnavailable": false
+      },
+      "relationships": []
+    },
+    {
+      "id": "ch-null",
+      "type": "chapter",
+      "attributes": {
+        "volume": null,
+        "chapter": null,
+        "title": null,
+        "translatedLanguage": "en",
+        "pages": 12,
+        "externalUrl": null,
+        "isUnavailable": false
+      },
+      "relationships": []
+    }
+  ],
+  "limit": 100,
+  "offset": 0,
+  "total": 4
+}

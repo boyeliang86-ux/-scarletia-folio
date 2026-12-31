@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="usagelog" path="usage_logs/" />
+    <cache-path name="usagelog_cache" path="usage_logs/" />
+</paths>

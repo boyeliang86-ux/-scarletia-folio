@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "example-json",
+  "name": "示例 JSON 书源",
+  "kind": "novel",
+  "parser": "json",
+  "baseUrl": "https://source.example.com",
+  "charset": "UTF-8",
+  "testQuery": "示例作品",
+  "allowedHosts": [],
+  "headers": {
+    "User-Agent": "ScarletiaFolio/1.0 (Android; com.scarletia.folio)",
+    "Accept": "application/json"
+  },
+  "search": {
+    "urlTemplate": "/api/search?q={query}&page={page}",
+    "method": "GET",
+    "pageStart": 1,
+    "listPath": "$.data.items[*]",
+    "fields": {
+      "id": {"select": "$.id"},
+      "title": {"select": "$.title"},
+      "cover": {"select": "$.cover"},
+      "detailUrl": {"select": "$.url"}
+    },
+    "nextPage": {"select": "$.data.next"}
+  },
+  "volumes": {
+    "urlTemplate": "{detailUrl}",
+    "method": "GET",
+    "listPath": "$.data.volumes[*]",
+    "fields": {
+      "id": {"select": "$.id"},
+      "title": {"select": "$.title"},
+      "detailUrl": {"select": "$.url"}
+    }
+  },
+  "download": {
+    "urlTemplate": "{detailUrl}",
+    "method": "GET",
+    "files": {
+      "EPUB": {"select": "$.data.files.epub"}
+    }
+  }
+}

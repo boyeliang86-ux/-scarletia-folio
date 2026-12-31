@@ -1,0 +1,7 @@
+[
+  {"id": 100704, "type": 1, "name": "無職転生 (1)", "name_cn": "无职转生 (1)", "relation": "单行本", "images": {"common": "https://lain.bgm.tv/pic/cover/c/100704.jpg"}},
+  {"id": 100705, "type": 1, "name": "無職転生 (2)", "name_cn": "无职转生 (2)", "relation": "单行本", "images": {"common": "https://lain.bgm.tv/pic/cover/c/100705.jpg"}},
+  {"id": 200001, "type": 2, "name": "无职转生 动画", "name_cn": "", "relation": "动画"},
+  {"id": 300001, "type": 1, "name": "画集", "name_cn": "", "relation": "画集"},
+  {"id": 100706, "type": 1, "name": "无职转生 番外", "name_cn": "", "relation": "番外篇"}
+]

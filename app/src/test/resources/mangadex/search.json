@@ -1,0 +1,27 @@
+{
+  "result": "ok",
+  "data": [
+    {
+      "id": "a1b2c3d4-1111-2222-3333-444444444444",
+      "type": "manga",
+      "attributes": {
+        "title": {"ja": "葬送のフリーレン", "en": "Frieren"},
+        "altTitles": [{"zh": "葬送的芙莉莲"}],
+        "description": {"zh": "勇者一行打倒魔王之后。", "en": "After the party defeated the demon king."},
+        "status": "ongoing",
+        "year": 2020,
+        "lastVolume": "13",
+        "lastChapter": "130",
+        "contentRating": "safe",
+        "originalLanguage": "ja"
+      },
+      "relationships": [
+        {"id": "cover-1", "type": "cover_art", "attributes": {"fileName": "abc.png"}},
+        {"id": "author-1", "type": "author", "attributes": {"name": "Kanehito Yamada"}}
+      ]
+    }
+  ],
+  "limit": 20,
+  "offset": 0,
+  "total": 1
+}

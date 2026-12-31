@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "",
+  "name": "",
+  "kind": "mixed",
+  "parser": "html",
+  "baseUrl": "",
+  "charset": "UTF-8",
+  "testQuery": "",
+  "allowedHosts": [],
+  "credentialRef": null,
+  "headers": {},
+  "search": {
+    "urlTemplate": "",
+    "method": "GET",
+    "pageStart": 1,
+    "listPath": "",
+    "fields": {
+      "id": {"select": "", "attr": "text"},
+      "title": {"select": "", "attr": "text"},
+      "detailUrl": {"select": "", "attr": "href"}
+    }
+  },
+  "volumes": {
+    "urlTemplate": "{detailUrl}",
+    "method": "GET",
+    "listPath": "",
+    "fields": {
+      "id": {"select": "", "attr": "href"},
+      "title": {"select": "", "attr": "text"},
+      "detailUrl": {"select": "", "attr": "href"}
+    }
+  },
+  "chapters": {
+    "urlTemplate": "{detailUrl}",
+    "method": "GET",
+    "listPath": "",
+    "fields": {
+      "id": {"select": "", "attr": "href"},
+      "title": {"select": "", "attr": "text"},
+      "detailUrl": {"select": "", "attr": "href"}
+    }
+  },
+  "download": {
+    "urlTemplate": "{detailUrl}",
+    "method": "GET",
+    "files": {},
+    "imageList": {
+      "listPath": "",
+      "url": {"select": "", "attr": "src"}
+    }
+  }
+}

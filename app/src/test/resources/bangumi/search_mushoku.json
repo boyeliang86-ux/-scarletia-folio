@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "id": 101114,
+      "type": 1,
+      "name": "無職転生 ～異世界行ったら本気だす～",
+      "name_cn": "无职转生～到了异世界就拿出真本事～",
+      "platform": "小说",
+      "series": true,
+      "nsfw": false,
+      "volumes": 0,
+      "summary": "系列简介",
+      "meta_tags": ["日本", "小说", "后宫", "原创", "已完结"],
+      "tags": [{"name": "轻小说", "count": 120, "total_count": 200}],
+      "images": {"large": "https://lain.bgm.tv/pic/cover/l/101114.jpg", "common": "https://lain.bgm.tv/pic/cover/c/101114.jpg"}
+    },
+    {
+      "id": 100704,
+      "type": 1,
+      "name": "無職転生 (1)",
+      "name_cn": "",
+      "platform": "小说",
+      "series": false,
+      "nsfw": false,
+      "meta_tags": [],
+      "tags": [{"name": "轻小说", "count": 10}],
+      "images": {"common": "https://lain.bgm.tv/pic/cover/c/100704.jpg"}
+    }
+  ],
+  "total": 39,
+  "limit": 20,
+  "offset": 0
+}
